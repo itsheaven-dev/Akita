@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/itsheaven-dev/Akita/refs/heads/main/img/AKITA.png" width="60">  — Memecoin Landing Page
+# <img src="https://raw.githubusercontent.com/itsheaven-dev/Akita/refs/heads/main/img/AKITA.png" width="80">  — Memecoin Landing Page
 
   <p>
     A high-converting, modern landing page for the <b>AKITA Memecoin</b> project, translated directly from a custom Figma design template.
